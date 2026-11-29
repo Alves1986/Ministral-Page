@@ -276,14 +276,6 @@ app.innerHTML = `
         <a class="wordmark" href="#top"><span class="brand-lockup"><img src="/ministral-logo-official.png" alt="Logo Ministral" /><span>ministral</span></span></a>
         <p class="footer-tagline">A operação da sua equipe,<br/><em>finalmente sob controle.</em></p>
       </div>
-      <div class="legal-footer-box" aria-label="Identificação empresarial e Encarregado de Dados (LGPD e Decreto 7.962/2013)">
-        <strong>Identificação e Transparência (Decreto nº 7.962/2013 e LGPD Art. 41)</strong>
-        <span><strong>Razão Social:</strong> ${COMPANY_NAME}</span>
-        <span><strong>CNPJ:</strong> ${COMPANY_CNPJ}</span>
-        <span><strong>Endereço:</strong> ${COMPANY_ADDRESS}</span>
-        <span><strong>Atendimento / SAC:</strong> <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a> · <a href="https://wa.me/5542991534011" target="_blank" rel="noreferrer" class="footer-whatsapp">${icon('spark', 14)} WhatsApp</a></span>
-        <span><strong>Encarregado de Dados (DPO):</strong> <a href="mailto:${DPO_EMAIL}">${DPO_EMAIL}</a></span>
-      </div>
       <div class="footer-links">
         <a href="#como-funciona">Como funciona</a>
         <a href="#recursos">Recursos</a>
