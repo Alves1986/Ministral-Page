@@ -162,7 +162,8 @@ app.innerHTML = `
       </nav>
       <div class="header-actions">
         <a class="login-link" href="https://ministral.app" target="_blank" rel="noreferrer">Acessar sistema ${icon('external', 15)}</a>
-        <a class="button button-dark button-small" href="#assinar">Quero começar ${icon('arrow', 16)}</a>
+        <a class="button button-dark button-small" href="https://wa.me/5542991534011" target="_blank" rel="noreferrer">${icon('spark', 15)} Falar no WhatsApp</a>
+        <a class="button button-lime button-small" href="https://wa.me/5542991534011" target="_blank" rel="noreferrer" aria-label="Falar no WhatsApp">${icon('spark', 15)} WhatsApp</a>
       </div>
       <button class="mobile-menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">${icon('menu', 23)}</button>
     </div>
@@ -289,7 +290,7 @@ app.innerHTML = `
         <span><strong>Razão Social:</strong> ${COMPANY_NAME}</span>
         <span><strong>CNPJ:</strong> ${COMPANY_CNPJ}</span>
         <span><strong>Endereço:</strong> ${COMPANY_ADDRESS}</span>
-        <span><strong>Atendimento / SAC:</strong> <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a></span>
+        <span><strong>Atendimento / SAC:</strong> <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a> · <a href="https://wa.me/5542991534011" target="_blank" rel="noreferrer" class="footer-whatsapp">${icon('spark', 14)} WhatsApp</a></span>
         <span><strong>Encarregado de Dados (DPO):</strong> <a href="mailto:${DPO_EMAIL}">${DPO_EMAIL}</a></span>
       </div>
       <div class="footer-links">
@@ -306,6 +307,7 @@ app.innerHTML = `
     <div class="container footer-bottom">
       <span>© 2026 Ministral. Todos os direitos reservados · Documentos Legais ${LEGAL_VERSION} em PT-BR.</span>
       <span>Pagamentos processados via Asaas · Proteção LGPD (Lei 13.709/2018) e CDC (Lei 8.078/1990).</span>
+      <a href="https://wa.me/5542991534011" target="_blank" rel="noreferrer" class="footer-whatsapp-cta">${icon('spark', 14)} WhatsApp: 55 42 99153-4011</a>
       <a href="#top" class="back-top">voltar ao topo ${icon('arrowUp', 14)}</a>
     </div>
   </footer>
