@@ -182,13 +182,18 @@ app.innerHTML = `
           <div class="eyebrow"><span class="eyebrow-mark"></span> Organização que libera tempo</div>
           <h1>Menos conflito de escala. <em>Mais gente certa</em> no lugar certo.</h1>
           <p class="hero-lead">O Ministral coloca equipes, escalas e pagamentos em um fluxo claro — para você cuidar do que realmente importa: servir melhor. Novas organizações já entram com <strong>3 meses grátis no Plano Enterprise</strong>.</p>
-          <div class="hero-actions">
-            <a class="button button-lime" href="#assinar">Liberar 3 meses grátis ${icon('arrow', 18)}</a>
-            <a class="text-link" href="#como-funciona">Ver como funciona <span>${icon('arrow', 16)}</span></a>
-          </div>
-          <div class="hero-note"><span class="note-check">${icon('check', 13)}</span> 3 meses grátis no Plano Enterprise no cadastro · Sem cartão · Conformidade LGPD & CDC.</div>
+<div class="hero-actions">
+             <a class="button button-lime" href="#assinar">Liberar 3 meses grátis ${icon('arrow', 18)}</a>
+             <a class="text-link" href="#como-funciona">Ver como funciona <span>${icon('arrow', 16)}</span></a>
+           </div>
+           <div class="hero-note"><span class="note-check">${icon('check', 13)}</span> 3 meses grátis no Plano Enterprise no cadastro · Sem cartão · Conformidade LGPD & CDC.</div>
+         </div>
+        <div class="hero-visual hero-visual-real reveal reveal-delay" id="produto">
+          <div class="visual-label label-top"><span class="status-dot"></span> visão geral da operação</div>
+          <div class="real-dashboard-frame"><img src="/ministral-dashboard-fictional.png" alt="Visão geral do painel Ministral com avatares ilustrativos" /><span class="real-dashboard-note">captura real do sistema · perfis ilustrativos</span></div>
+          <div class="visual-label label-bottom">${icon('spark', 15)} uma operação mais leve começa aqui</div>
         </div>
-      </div>
+       </div>
       <div class="container trust-strip"><span>Para quem coordena pessoas e precisa de clareza</span><div class="trust-line"></div><span class="trust-item">${icon('check', 14)} 3 meses grátis no Enterprise</span><span class="trust-item">${icon('check', 14)} escalas previsíveis</span><span class="trust-item">${icon('check', 14)} cobrança transparente via Asaas</span></div>
     </section>
 
@@ -213,6 +218,10 @@ app.innerHTML = `
 
     <section class="proof-section section-pad">
       <div class="container proof-grid"><div class="proof-quote"><span class="quote-mark">“</span><blockquote>A ferramenta certa não faz mais barulho. Ela devolve o silêncio que a operação estava pedindo.</blockquote><div class="quote-caption"><span class="quote-line"></span><span>Uma nova forma de organizar começa com uma visão mais clara.</span></div></div><div class="proof-card"><div class="proof-card-top"><span class="eyebrow">confiança na rotina</span>${icon('heart', 19)}</div><div class="proof-metric">1<span> só lugar</span></div><p>para acompanhar pessoas, escalas, pendências e o próximo passo da sua operação.</p><div class="proof-list"><span>${icon('check', 14)} sem planilha espalhada</span><span>${icon('check', 14)} sem depender de memória</span><span>${icon('check', 14)} sem cobrança escondida</span></div></div></div>
+    </section>
+
+    <section class="real-product-section section-pad">
+      <div class="container real-product-grid"><div class="real-product-image-wrap"><img src="/ministral-schedule-fictional.png" alt="Central de Escalas do Ministral com perfis ilustrativos" class="real-product-image" /><div class="real-image-caption"><span class="status-dot"></span><span>captura real do sistema · perfis ilustrativos</span></div></div><div class="real-product-copy"><div class="eyebrow"><span class="eyebrow-mark"></span> Produto de verdade, rotina de verdade</div><h2>Da agenda do culto ao detalhe da <em>escala.</em></h2><p>A Central de Escalas reúne cultos, vagas, funções e regras de agenda em uma visão operacional única. Organize a equipe, libere a escala e acompanhe cada compromisso sem ruído.</p><div class="real-product-points"><span>${icon('calendar', 16)} cultos e programações do mês</span><span>${icon('users', 16)} membros organizados por função</span><span>${icon('spark', 16)} escala liberada com poucos cliques</span></div><a class="text-link" href="https://ministral.app" target="_blank" rel="noreferrer">Ver o painel real <span>${icon('external', 15)}</span></a></div></div>
     </section>
 
     <section class="testimonials-section section-pad" id="casos-de-uso">
