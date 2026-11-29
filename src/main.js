@@ -162,7 +162,6 @@ app.innerHTML = `
       </nav>
       <div class="header-actions">
         <a class="login-link" href="https://ministral.app" target="_blank" rel="noreferrer">Acessar sistema ${icon('external', 15)}</a>
-        <a class="button button-dark button-small" href="https://wa.me/5542991534011" target="_blank" rel="noreferrer">${icon('spark', 15)} Falar no WhatsApp</a>
         <a class="button button-lime button-small" href="https://wa.me/5542991534011" target="_blank" rel="noreferrer" aria-label="Falar no WhatsApp">${icon('spark', 15)} WhatsApp</a>
       </div>
       <button class="mobile-menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">${icon('menu', 23)}</button>
