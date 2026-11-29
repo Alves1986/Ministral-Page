@@ -133,15 +133,15 @@ const pricingCards = [
   },
   {
     name: 'Enterprise',
-    badge: '3 meses grátis p/ novas igrejas',
+    badge: 'assinatura mensal',
     price: 'R$ 99,00',
     suffix: '/mês',
-    description: 'Controle ilimitado e atendimento dedicado · grátis nos 3 primeiros meses no cadastro',
+    description: 'Controle ilimitado e atendimento dedicado · cobrança imediata via Asaas',
     checkout: 'https://www.asaas.com/000/c/x6no3kwe2ylb4a13',
     ctaLabel: 'Assinar Enterprise',
     buttonClass: 'button-light',
     tone: 'enterprise',
-    legalNote: 'Novas organizações ganham 3 meses grátis sem cartão. Na assinatura: renovação mensal automática, cancele em 1 clique e reembolso em 7 dias (CDC Art. 49).',
+    legalNote: 'Cobrança mensal automática via Asaas (sem trial). Cancele em 1 clique no app. Reembolso integral em 7 dias (CDC Art. 49). Novas organizações: cadastre-se grátis e ganhe 3 meses Enterprise no plano "Enterprise Free" acima.',
     features: ['Membros ilimitados', 'Ministérios ilimitados', 'Múltiplos administradores', 'Relatórios avançados e customizados', 'Suporte dedicado WhatsApp/Call', 'Orientação de implantação para equipe', 'Atendimento prioritário em horário comercial', 'Exportação completa de dados (JSON/CSV)'],
     unavailable: []
   }
@@ -240,7 +240,7 @@ app.innerHTML = `
     </section>
 
     <section class="offer-section pricing-section section-pad" id="assinar">
-      <div class="container pricing-intro"><div><div class="eyebrow"><span class="eyebrow-mark"></span> Escolha o seu ritmo</div><h2>Comece no topo.<br/><em>3 meses por nossa conta.</em></h2></div><p>Novas organizações entram direto com 3 meses grátis no Plano Enterprise completo, sem cartão de crédito. Preços totais claros, sem taxa de adesão ou fidelidade, com direito de arrependimento de 7 dias (CDC Art. 49) e cancelamento direto pelo aplicativo.</p></div>
+      <div class="container pricing-intro"><div><div class="eyebrow"><span class="eyebrow-mark"></span> Escolha o seu ritmo</div><h2>Comece no topo.<br/><em>3 meses por nossa conta.</em></h2></div><p><strong>Novas organizações:</strong> cadastre-se no plano <strong>Enterprise Free</strong> acima e ganhe 3 meses grátis sem cartão. <strong>Já tem organização?</strong> Escolha Pro (R$ 49/mês) ou Enterprise (R$ 99/mês) — cobrança imediata via Asaas, sem trial. Cancele em 1 clique, reembolso em 7 dias (CDC Art. 49).</p></div>
       <div class="container pricing-grid">${pricingCards.map((plan) => `<article class="pricing-card ${plan.featured ? 'pricing-card-featured' : ''} ${plan.tone}"><div class="pricing-card-top"><span class="pricing-name">${plan.name}</span>${plan.badge ? `<span class="pricing-badge">${plan.badge}</span>` : (plan.featured ? '<span class="pricing-badge">mais escolhido</span>' : '')}</div><p class="pricing-description">${plan.description}</p><div class="pricing-price">${plan.price}${plan.suffix ? `<small>${plan.suffix}</small>` : ''}</div><p class="pricing-legal-note">${plan.legalNote}</p><div class="pricing-divider"></div><ul class="pricing-features">${plan.features.map((feature) => `<li>${icon('check', 14)} ${feature}</li>`).join('')}${plan.unavailable.map((feature) => `<li class="pricing-unavailable">${icon('close', 14)} ${feature}</li>`).join('')}</ul><a class="button ${plan.buttonClass || (plan.featured ? 'button-lime' : 'button-light')} button-full" href="${plan.checkout}" target="_blank" rel="noreferrer">${plan.ctaLabel || 'Assinar Agora'} ${icon('arrow', 16)}</a></article>`).join('')}</div>
       <div class="container pricing-footnote">
         <span>${icon('shield', 15)} Pagamento seguro via Asaas · Preço total final sem taxas ocultas (CDC Art. 31)</span>
