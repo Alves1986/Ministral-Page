@@ -32,6 +32,8 @@ const icon = (name, size = 20) => {
   return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.spark}</svg>`;
 };
 
+const whatsappIcon = (size = 22) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>`;
+
 const navItems = [
   ['Como funciona', '#como-funciona'],
   ['Recursos', '#recursos'],
@@ -142,7 +144,7 @@ const pricingCards = [
     ctaLabel: 'Assinar Enterprise',
     buttonClass: 'button-light',
     tone: 'enterprise',
-    legalNote: 'Cobrança mensal automática via Asaas (sem trial). Cancele em 1 clique no app. Reembolso integral em 7 dias (CDC Art. 49). Novas organizações: cadastre-se grátis e ganhe 3 meses Enterprise no plano "Enterprise Free" acima.',
+    legalNote: 'Cobrança mensal automática via Asaas (sem trial). Cancele em 1 clique no app. Reembolso integral em 7 dias (CDC Art. 49). Novas organizações: cadastre-se grátis e ganhe 3 meses Enterprise no plano "Enterprise Free".',
     features: ['Membros ilimitados', 'Ministérios ilimitados', 'Múltiplos administradores', 'Relatórios avançados e customizados', 'Suporte dedicado WhatsApp/Call', 'Orientação de implantação para equipe', 'Atendimento prioritário em horário comercial', 'Exportação completa de dados (JSON/CSV)'],
     unavailable: []
   }
@@ -156,7 +158,7 @@ app.innerHTML = `
   <header class="site-header">
     <div class="container header-inner">
       <a class="wordmark" href="#top" aria-label="Ministral, início">
-        <span class="brand-lockup"><img src="/ministral-logo-official.png" alt="" width="512" height="512" /><span>ministral</span></span>
+        <span class="brand-lockup"><span class="logo-crop"><img src="/ministral-logo-official.png" alt="" width="512" height="512" /></span><span>ministral</span></span>
       </a>
       <nav class="desktop-nav" aria-label="Navegação principal">
         ${navItems.map(([label, href]) => `<a href="${href}">${label}</a>`).join('')}
@@ -214,8 +216,10 @@ app.innerHTML = `
               </g>`).join('')}
             </svg>
           </div>
-          <span class="quadro-selo selo-troca">${icon('check', 16)} Troca sem aprovação do líder</span>
-          <span class="quadro-selo selo-glory">${icon('spark', 16)} GloryCoins de presença</span>
+          <div class="quadro-selos">
+            <span>${icon('check', 16)} Troca sem aprovação do líder</span>
+            <span>${icon('spark', 16)} GloryCoins de presença</span>
+          </div>
         </div>
       </div>
     </section>
@@ -231,7 +235,7 @@ app.innerHTML = `
     <section class="features-section section-clara section-pad" id="recursos">
       <div class="container">
         <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-mark"></span> O que muda na prática</div><h2>Clareza para organizar.<br/><em>Tranquilidade para conduzir.</em></h2></div><p>A escala da igreja inteira, num lugar só.</p></div>
-        <div class="feature-grid">${featureCards.map((card) => `<article class="feature-card reveal"><div class="feature-top"><span class="feature-number">${card.number}</span><span class="feature-icon">${icon(card.icon, 24)}</span></div><h3>${card.title}</h3><p>${card.text}</p>${card.quadro ? `<div class="mini-quadro" aria-hidden="true"><svg viewBox="0 0 380 120"><rect x="6" y="8" width="368" height="46" rx="13" fill="rgba(245,247,252,.07)" stroke="rgba(214,178,94,.35)"/><circle cx="34" cy="31" r="11" fill="#D6B25E"/><path d="m29 31 4 4 7-7" stroke="#0A1830" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="58" y="38" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#F5F7FC">Sai: Ana · Entra: Pedro</text><rect x="6" y="66" width="368" height="46" rx="13" fill="rgba(245,247,252,.04)" stroke="rgba(214,178,94,.2)"/><circle cx="34" cy="89" r="11" fill="none" stroke="#D6B25E" stroke-width="2.4"/></svg></div>` : ''}</article>`).join('')}</div>
+        <div class="feature-grid">${featureCards.map((card) => `<article class="feature-card reveal"><div class="feature-top"><span class="feature-number">${card.number}</span><span class="feature-icon">${icon(card.icon, 24)}</span></div><h3>${card.title}</h3><p>${card.text}</p>${card.quadro ? `<div class="mini-quadro" role="img" aria-label="Exemplo de troca direta: Ana não pode servir no domingo, Pedro entra no lugar e a escala é atualizada na hora, sem aprovação do líder"><svg viewBox="0 0 380 132"><rect x="6" y="6" width="368" height="54" rx="13" fill="rgba(245,247,252,.07)" stroke="rgba(214,178,94,.35)"/><circle cx="36" cy="33" r="12" fill="none" stroke="#D6B25E" stroke-width="2.4"/><path d="M30 33h12M37 27l6 6-6 6" stroke="#D6B25E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="29" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F7FC">Domingo · Louvor</text><text x="60" y="49" font-family="Inter, Arial, sans-serif" font-size="14" fill="#A9BAD6">Ana não pode · Pedro entra no lugar</text><rect x="6" y="72" width="368" height="54" rx="13" fill="rgba(214,178,94,.14)" stroke="rgba(214,178,94,.55)"/><circle cx="36" cy="99" r="12" fill="#D6B25E"/><path d="m30.5 99 4 4 7.5-7.5" stroke="#0A1830" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="95" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F7FC">Troca aceita</text><text x="60" y="115" font-family="Inter, Arial, sans-serif" font-size="14" fill="#C7D2E8">Escala atualizada na hora, sem o líder</text></svg></div>` : ''}</article>`).join('')}</div>
         <div class="recursos-cta"><a class="button button-dark" data-cta href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 17)}</a></div>
       </div>
     </section>
@@ -277,7 +281,7 @@ app.innerHTML = `
     </section>
 
     <section class="pricing-section section-pad" id="assinar">
-      <div class="container pricing-intro"><div><div class="eyebrow"><span class="eyebrow-mark"></span> Escolha o seu ritmo</div><h2>Comece no topo.<br/><em>3 meses por nossa conta.</em></h2></div><p><strong>Novas organizações:</strong> cadastre-se no plano <strong>Enterprise Free</strong> acima e ganhe 3 meses grátis sem cartão. <strong>Já tem organização?</strong> Escolha Pro (R$ 49/mês) ou Enterprise (R$ 99/mês) — cobrança imediata via Asaas, sem trial. Cancele em 1 clique, reembolso em 7 dias (CDC Art. 49).</p></div>
+      <div class="container pricing-intro"><div><div class="eyebrow"><span class="eyebrow-mark"></span> Escolha o seu ritmo</div><h2>Comece no topo.<br/><em>3 meses por nossa conta.</em></h2></div><p><strong>Novas organizações:</strong> cadastre-se no plano <strong>Enterprise Free</strong> abaixo e ganhe 3 meses grátis sem cartão. <strong>Já tem organização?</strong> Escolha Pro (R$ 49/mês) ou Enterprise (R$ 99/mês) — cobrança imediata via Asaas, sem trial. Cancele em 1 clique, reembolso em 7 dias (CDC Art. 49).</p></div>
       <div class="container pricing-grid">${pricingCards.map((plan) => `<article class="pricing-card ${plan.featured ? 'pricing-card-featured' : ''} ${plan.tone}"><div class="pricing-card-top"><span class="pricing-name">${plan.name}</span>${plan.badge ? `<span class="pricing-badge">${plan.badge}</span>` : (plan.featured ? '<span class="pricing-badge">mais escolhido</span>' : '')}</div><p class="pricing-description">${plan.description}</p><div class="pricing-price">${plan.price}${plan.suffix ? `<small>${plan.suffix}</small>` : ''}</div><small class="pricing-legal-note">${plan.legalNote}</small><div class="pricing-divider"></div><ul class="pricing-features">${plan.features.map((feature) => `<li>${icon('check', 14)} ${feature}</li>`).join('')}${plan.unavailable.map((feature) => `<li class="pricing-unavailable">${icon('close', 14)} ${feature}</li>`).join('')}</ul><a class="button ${plan.featured ? 'button-ouro' : 'button-light'} button-full" ${plan.featured ? 'data-cta' : ''} href="${plan.checkout}" target="_blank" rel="noreferrer">${plan.ctaLabel || 'Assinar Agora'} ${icon('arrow', 16)}</a></article>`).join('')}</div>
       <div class="container pricing-footnote">
         <small>${icon('shield', 15)} Pagamento seguro via Asaas · Preço total final sem taxas ocultas (CDC Art. 31)</small>
@@ -320,7 +324,7 @@ app.innerHTML = `
   <footer class="site-footer">
     <div class="container footer-top">
       <div>
-        <a class="wordmark" href="#top"><span class="brand-lockup"><img src="/ministral-logo-official.png" alt="" width="512" height="512" /><span>ministral</span></span></a>
+        <a class="wordmark" href="#top"><span class="brand-lockup"><span class="logo-crop"><img src="/ministral-logo-official.png" alt="" width="512" height="512" /></span><span>ministral</span></span></a>
         <p class="footer-tagline">A operação da sua equipe,<br/><em>finalmente sob controle.</em></p>
       </div>
       <div class="footer-links">
@@ -335,9 +339,9 @@ app.innerHTML = `
       </div>
     </div>
     <div class="container footer-bottom">
-      <small>© 2026 Ministral. Todos os direitos reservados · Documentos Legais ${LEGAL_VERSION} em PT-BR.</small>
+      <small>© 2026 Ministral · Documentos Legais ${LEGAL_VERSION}</small>
       <small>Pagamentos via Asaas · LGPD (Lei 13.709/2018) e CDC (Lei 8.078/1990).</small>
-      <a href="https://wa.me/5542991534011" target="_blank" rel="noreferrer" class="footer-whatsapp-cta">${icon('spark', 14)} WhatsApp: 55 42 99153-4011</a>
+      <a href="https://wa.me/5542991534011" target="_blank" rel="noreferrer" class="footer-whatsapp-cta" aria-label="Falar com o Ministral no WhatsApp" title="WhatsApp">${whatsappIcon(22)}</a>
       <a href="#top" class="back-top">voltar ao topo ${icon('arrowUp', 14)}</a>
     </div>
   </footer>
