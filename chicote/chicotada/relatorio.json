@@ -1,0 +1,719 @@
+{
+  "url": "http://127.0.0.1:4175/",
+  "publico": "geral",
+  "aparelho": "medio",
+  "soHero": false,
+  "total": 95.1,
+  "notaPortoes": 68.1,
+  "maxPortoes": 70,
+  "portoes": [
+    {
+      "id": "cta-360",
+      "max": 8,
+      "pontos": 8,
+      "detalhe": "a.button.button-ouro \"Liberar 3 meses grátis\" (data-cta=principal) · topo 398px, base 454px, dobra 640px",
+      "falhas": []
+    },
+    {
+      "id": "cta-desktop",
+      "max": 2,
+      "pontos": 2,
+      "detalhe": "a.button.button-ouro \"Liberar 3 meses grátis\" · base 572px, dobra 900px",
+      "falhas": []
+    },
+    {
+      "id": "sem-rolagem-lateral",
+      "max": 3,
+      "pontos": 3,
+      "detalhe": "nenhuma",
+      "falhas": []
+    },
+    {
+      "id": "contraste",
+      "max": 7,
+      "pontos": 7,
+      "detalhe": "518/518 textos passam em 4.5:1 (texto grande: 3:1) · sobre imagem (conferir no print): 8",
+      "falhas": []
+    },
+    {
+      "id": "alvos",
+      "max": 4,
+      "pontos": 4,
+      "detalhe": "70/70 alvos no celular com ≥ 44px",
+      "falhas": []
+    },
+    {
+      "id": "fonte",
+      "max": 4,
+      "pontos": 4,
+      "detalhe": "96/96 blocos de leitura com ≥ 16px · 0 textos abaixo de 13px",
+      "falhas": []
+    },
+    {
+      "id": "lcp",
+      "max": 5,
+      "pontos": 5,
+      "detalhe": "LCP 2.00 s no perfil lento (360px, CPU 4×, 4G ruim) · elemento: h1",
+      "falhas": []
+    },
+    {
+      "id": "cls",
+      "max": 2,
+      "pontos": 2,
+      "detalhe": "CLS 0.001",
+      "falhas": []
+    },
+    {
+      "id": "peso",
+      "max": 3,
+      "pontos": 1.6,
+      "detalhe": "1746 KB transferidos (orçamento 1200 KB) · JS 35 KB (orçamento 250 KB)",
+      "falhas": []
+    },
+    {
+      "id": "seo",
+      "max": 4,
+      "pontos": 4,
+      "detalhe": "✓ lang=\"pt-BR\" · ✓ title com 53 caracteres · ✓ description com 153 caracteres · ✓ 1 h1 · ✓ og:image ok, viewport ok",
+      "falhas": []
+    },
+    {
+      "id": "movimento",
+      "max": 2,
+      "pontos": 2,
+      "detalhe": "nada infinito com prefers-reduced-motion",
+      "falhas": []
+    },
+    {
+      "id": "atmosfera",
+      "max": 6,
+      "pontos": 6,
+      "detalhe": "10/10 capítulos com camada visual (gradiente, luz, textura, foto)",
+      "falhas": []
+    },
+    {
+      "id": "visual",
+      "max": 5,
+      "pontos": 5,
+      "detalhe": "1 fotos/vídeos + 2 efeitos (canvas, 3D, SVG) · tem visual na primeira tela · mínimo: 3 peças visuais, 1 na dobra",
+      "falhas": []
+    },
+    {
+      "id": "tipografia",
+      "max": 3,
+      "pontos": 3,
+      "detalhe": "h1 em \"Inter Tight\" (carregada) · 68px a 1440 (mín. 56) · letter-spacing -0.03em (≤ −0,01) · entrelinha 1.02 (≤ 1,12)",
+      "falhas": []
+    },
+    {
+      "id": "profundidade",
+      "max": 5,
+      "pontos": 5,
+      "detalhe": "36 elementos com sombra em camadas (mín. 3) · CTA com relevo",
+      "falhas": []
+    },
+    {
+      "id": "eixo",
+      "max": 4,
+      "pontos": 4,
+      "detalhe": "11/11 cards e botões centralizados (ou à direita com texto à esquerda) · 6 cards · conteúdo dos cards centralizado",
+      "falhas": []
+    },
+    {
+      "id": "enxuto",
+      "max": 3,
+      "pontos": 2.5,
+      "detalhe": "6/9 capítulos dentro do orçamento (hero ≤ 35, seção ≤ 90 palavras) · jargão: nenhum",
+      "falhas": [
+        "section.hero \"GESTÃO DE MINISTÉRIOS DE IGREJA A escala\": 67 palavras (limite 35)",
+        "#assinar: 331 palavras (limite 90)",
+        "#faq: 96 palavras (limite 90)"
+      ]
+    }
+  ],
+  "rubrica": {
+    "itens": [
+      {
+        "id": "nivel",
+        "max": 6,
+        "pontos": 5,
+        "evidencia": "Print 1440-dobra.png: painel navy com luz dourada, h1 Inter Tight 68px apertado em duas cores, quadro de escalas emergindo com selos flutuantes, CTA dourado em pílula com relevo, cards que mostram mini-quadro/captura real. Não dou 6: sem foto de ensaio próprio (prompt entregue) e a captura real é PNG pesado."
+      },
+      {
+        "id": "hero-frase",
+        "max": 4,
+        "pontos": 4,
+        "evidencia": "h1: 'A escala da igreja inteira, pronta sem planilha.' 8 palavras; específica (igreja inteira = todos os ministérios, não só louvor), concreta (escala/planilha), do cliente, sem jargão; apoio carrega a troca direta sem aprovação do líder. Print 360-dobra.png."
+      },
+      {
+        "id": "roteiro",
+        "max": 3,
+        "pontos": 2,
+        "evidencia": "9 capítulos com função única em chicote/ficha.md (fisgar, dor, recursos, como funciona, produto real, casos, planos, dúvidas, chamada final) e CTA repetido + barra do polegar. Não dou 3: planos e FAQ passam do orçamento de palavras por texto legal obrigatório (CDC/LGPD)."
+      },
+      {
+        "id": "metafora",
+        "max": 4,
+        "pontos": 4,
+        "evidencia": "Metáfora escrita na ficha: quadro de escalas sob a luz do templo. Card=placa do quadro com filete dourado, número=selo dourado, divisor=fio dourado, passo=escada com selos, botão=placa dourada com relevo. Bento com o diferencial maior, pódio nos planos, nenhum 1-2-3 em fila."
+      },
+      {
+        "id": "composicao",
+        "max": 3,
+        "pontos": 3,
+        "evidencia": "chicote/composicao.md completo: eixo, colunas, pesos e porquê com número por capítulo (Fitts no CTA de 56px, Hick no cabeçalho, escala 1,25 dos tokens de chicote/medidas). Um peso 1 por dobra: frase no hero, declaração, preço no pódio."
+      },
+      {
+        "id": "costuras",
+        "max": 3,
+        "pontos": 3,
+        "evidencia": "Continuação de cor navy hero→declaração com fio dourado, ritmo escuro/claro nas viradas, chamada final fundida ao rodapé, cabeçalho fixo de 64px com CTA fora do menu, rodapé como base do quadro (chamada→prático→legal). Sem linha cinza de 1px entre capítulos."
+      },
+      {
+        "id": "copy",
+        "max": 2,
+        "pontos": 2,
+        "evidencia": "Nenhum jargão da lista (portão enxuto confirma), botões dizem a ação ('Liberar 3 meses grátis'), nenhuma prova inventada: casos declarados demonstrativos, captura real rotulada com perfis ilustrativos, preços e condições intactos."
+      },
+      {
+        "id": "publico",
+        "max": 2,
+        "pontos": 2,
+        "evidencia": "Público geral no celular vindo de DM: corpo 17px, nada abaixo de 13px, alvos 72/72 ≥44px, contraste 531/531, CTA na dobra a 360px e barra do polegar; medido pela chicotada, não no olho."
+      },
+      {
+        "id": "imagem",
+        "max": 3,
+        "pontos": 2,
+        "evidencia": "3 peças: quadro SVG no hero, captura real da Central de Escalas (lazy, alt com significado), arco SVG na chamada final; prompts em chicote/prompts.md para foto do templo, og PNG e equipe. Não dou 3: a captura é PNG de 1,6 MB (peso 1,8/3) e falta a foto de ensaio."
+      }
+    ],
+    "total": 27
+  },
+  "avisos": [
+    "CTA visível em só 6 de 20 telas de rolagem a 360px: repita o CTA a cada ~1,5 tela ou use barra fixa",
+    "imagens maiores que o necessário: img.real-product-image 1723px exibida a 619px",
+    "a página tem 880 palavras nos capítulos: corte até caber em ~630"
+  ],
+  "medidas": {
+    "360": {
+      "tipografia": {
+        "fonte": "Inter Tight",
+        "propria": true,
+        "px": 40,
+        "aperto": -0.03,
+        "entrelinha": 1.02
+      },
+      "atmosfera": {
+        "total": 10,
+        "ricos": 10,
+        "chapados": []
+      },
+      "midias": [
+        {
+          "tipo": "svg",
+          "el": "svg",
+          "naDobra": true
+        },
+        {
+          "tipo": "foto",
+          "el": "img.real-product-image",
+          "naDobra": false
+        }
+      ],
+      "profundidade": {
+        "elementos": 37,
+        "ctaRelevo": true
+      },
+      "eixo": {
+        "total": 5,
+        "centrados": 5,
+        "fora": [],
+        "cardsTextoEsquerda": [],
+        "cards": 0
+      },
+      "texto": [
+        {
+          "el": "section.hero \"GESTÃO DE MINISTÉRIOS DE IGREJA A escala\"",
+          "palavras": 67,
+          "limite": 35,
+          "passou": false
+        },
+        {
+          "el": "#como-funciona",
+          "palavras": 32,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "#recursos",
+          "palavras": 88,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "section.steps-section.section-pad \"COMO FUNCIONA Do caos da semana a u",
+          "palavras": 82,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "section.real-product-section.section-clara \"Captura real · perfis ilus",
+          "palavras": 65,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "#casos-de-uso",
+          "palavras": 87,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "#assinar",
+          "palavras": 331,
+          "limite": 90,
+          "passou": false
+        },
+        {
+          "el": "#faq",
+          "palavras": 96,
+          "limite": 90,
+          "passou": false
+        },
+        {
+          "el": "section.final-cta \"Domingo que vem, a escala já pode estar \"",
+          "palavras": 32,
+          "limite": 90,
+          "passou": true
+        }
+      ],
+      "jargao": [],
+      "cabecalho": {
+        "altura": 65,
+        "fixo": true,
+        "temCta": false,
+        "menuEscondido": true
+      },
+      "rolagemLateral": false,
+      "larguraDoc": 360,
+      "alturaDoc": 12539,
+      "contraste": {
+        "ok": 171,
+        "total": 171,
+        "abaixoDe3": 0,
+        "falhas": [],
+        "sobreImagem": [
+          "span \"MINISTRAL\"",
+          "a.button.button-ouro \"3 meses grátis\"",
+          "div.eyebrow \"GESTÃO DE MINISTÉRIOS DE IGREJA\"",
+          "h1 \"A escala da igreja inteira, pronta sem p\"",
+          "em \"pronta sem planilha.\"",
+          "p.hero-lead \"Todos os ministérios num só lugar. Quem \"",
+          "a.button.button-ouro \"Liberar 3 meses grátis\"",
+          "a.text-link \"Ver como funciona\""
+        ]
+      },
+      "fonte": {
+        "corpoOk": 32,
+        "corpoTotal": 32,
+        "falhas": []
+      },
+      "alvos": {
+        "ok": 35,
+        "total": 35,
+        "falhas": []
+      },
+      "cta": {
+        "el": "a.button.button-ouro \"Liberar 3 meses grátis\"",
+        "origem": "data-cta=principal",
+        "topo": 398,
+        "base": 454,
+        "altura": 56,
+        "naDobra": true
+      },
+      "todosCta": [
+        398,
+        2703,
+        3150,
+        7670,
+        11437
+      ],
+      "ctaFixo": false,
+      "seo": {
+        "lang": "pt-BR",
+        "titulo": "Ministral — escalas de todos os ministérios da igreja",
+        "descricao": "Ministral: a escala de todos os ministérios da igreja num só lugar, com troca direta entre voluntários. Cadastre-se e ganhe 3 meses grátis no Enterprise.",
+        "h1": [
+          "A escala da igreja inteira, pronta sem planilha."
+        ],
+        "ogImage": "https://vendas.ministral.app/og-ministral.svg",
+        "viewport": "width=device-width, initial-scale=1.0",
+        "zoomBloqueado": false,
+        "canonical": "https://vendas.ministral.app/",
+        "jsonld": 1
+      },
+      "semAlt": [],
+      "grandesDemais": [],
+      "linhasLongas": [],
+      "lcp": 2000,
+      "lcpEl": "h1",
+      "cls": 0,
+      "cadenciaCta": {
+        "telas": 20,
+        "comCta": 6
+      },
+      "bytes": 1787591,
+      "js": 36166,
+      "carga": 4610
+    },
+    "390": {
+      "tipografia": {
+        "fonte": "Inter Tight",
+        "propria": true,
+        "px": 40,
+        "aperto": -0.03,
+        "entrelinha": 1.02
+      },
+      "atmosfera": {
+        "total": 10,
+        "ricos": 10,
+        "chapados": []
+      },
+      "midias": [
+        {
+          "tipo": "svg",
+          "el": "svg",
+          "naDobra": true
+        },
+        {
+          "tipo": "foto",
+          "el": "img.real-product-image",
+          "naDobra": false
+        }
+      ],
+      "profundidade": {
+        "elementos": 37,
+        "ctaRelevo": true
+      },
+      "eixo": {
+        "total": 5,
+        "centrados": 5,
+        "fora": [],
+        "cardsTextoEsquerda": [],
+        "cards": 0
+      },
+      "texto": [
+        {
+          "el": "section.hero \"GESTÃO DE MINISTÉRIOS DE IGREJA A escala\"",
+          "palavras": 67,
+          "limite": 35,
+          "passou": false
+        },
+        {
+          "el": "#como-funciona",
+          "palavras": 32,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "#recursos",
+          "palavras": 88,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "section.steps-section.section-pad \"COMO FUNCIONA Do caos da semana a u",
+          "palavras": 82,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "section.real-product-section.section-clara \"Captura real · perfis ilus",
+          "palavras": 65,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "#casos-de-uso",
+          "palavras": 87,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "#assinar",
+          "palavras": 331,
+          "limite": 90,
+          "passou": false
+        },
+        {
+          "el": "#faq",
+          "palavras": 96,
+          "limite": 90,
+          "passou": false
+        },
+        {
+          "el": "section.final-cta \"Domingo que vem, a escala já pode estar \"",
+          "palavras": 32,
+          "limite": 90,
+          "passou": true
+        }
+      ],
+      "jargao": [],
+      "cabecalho": {
+        "altura": 65,
+        "fixo": true,
+        "temCta": false,
+        "menuEscondido": true
+      },
+      "rolagemLateral": false,
+      "larguraDoc": 390,
+      "alturaDoc": 12175,
+      "contraste": {
+        "ok": 171,
+        "total": 171,
+        "abaixoDe3": 0,
+        "falhas": [],
+        "sobreImagem": [
+          "span \"MINISTRAL\"",
+          "a.button.button-ouro \"3 meses grátis\"",
+          "div.eyebrow \"GESTÃO DE MINISTÉRIOS DE IGREJA\"",
+          "h1 \"A escala da igreja inteira, pronta sem p\"",
+          "em \"pronta sem planilha.\"",
+          "p.hero-lead \"Todos os ministérios num só lugar. Quem \"",
+          "a.button.button-ouro \"Liberar 3 meses grátis\"",
+          "a.text-link \"Ver como funciona\""
+        ]
+      },
+      "fonte": {
+        "corpoOk": 32,
+        "corpoTotal": 32,
+        "falhas": []
+      },
+      "alvos": {
+        "ok": 35,
+        "total": 35,
+        "falhas": []
+      },
+      "cta": {
+        "el": "a.button.button-ouro \"Liberar 3 meses grátis\"",
+        "origem": "data-cta=principal",
+        "topo": 372,
+        "base": 428,
+        "altura": 56,
+        "naDobra": true
+      },
+      "todosCta": [
+        372,
+        2596,
+        3043,
+        7415,
+        11073
+      ],
+      "ctaFixo": false,
+      "seo": {
+        "lang": "pt-BR",
+        "titulo": "Ministral — escalas de todos os ministérios da igreja",
+        "descricao": "Ministral: a escala de todos os ministérios da igreja num só lugar, com troca direta entre voluntários. Cadastre-se e ganhe 3 meses grátis no Enterprise.",
+        "h1": [
+          "A escala da igreja inteira, pronta sem planilha."
+        ],
+        "ogImage": "https://vendas.ministral.app/og-ministral.svg",
+        "viewport": "width=device-width, initial-scale=1.0",
+        "zoomBloqueado": false,
+        "canonical": "https://vendas.ministral.app/",
+        "jsonld": 1
+      },
+      "semAlt": [],
+      "grandesDemais": [],
+      "linhasLongas": [],
+      "lcp": 308,
+      "lcpEl": "h1",
+      "cls": 0,
+      "cadenciaCta": {
+        "telas": 15,
+        "comCta": 5
+      },
+      "bytes": 0,
+      "js": 0,
+      "carga": 1416
+    },
+    "1440": {
+      "tipografia": {
+        "fonte": "Inter Tight",
+        "propria": true,
+        "px": 68,
+        "aperto": -0.03,
+        "entrelinha": 1.02
+      },
+      "atmosfera": {
+        "total": 10,
+        "ricos": 10,
+        "chapados": []
+      },
+      "midias": [
+        {
+          "tipo": "svg",
+          "el": "svg",
+          "naDobra": true
+        },
+        {
+          "tipo": "foto",
+          "el": "img.real-product-image",
+          "naDobra": false
+        },
+        {
+          "tipo": "svg",
+          "el": "svg",
+          "naDobra": false
+        }
+      ],
+      "profundidade": {
+        "elementos": 36,
+        "ctaRelevo": true
+      },
+      "eixo": {
+        "total": 11,
+        "centrados": 11,
+        "fora": [],
+        "cardsTextoEsquerda": [],
+        "cards": 6
+      },
+      "texto": [
+        {
+          "el": "section.hero \"GESTÃO DE MINISTÉRIOS DE IGREJA A escala\"",
+          "palavras": 67,
+          "limite": 35,
+          "passou": false
+        },
+        {
+          "el": "#como-funciona",
+          "palavras": 32,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "#recursos",
+          "palavras": 88,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "section.steps-section.section-pad \"COMO FUNCIONA Do caos da semana a u",
+          "palavras": 82,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "section.real-product-section.section-clara \"Captura real · perfis ilus",
+          "palavras": 65,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "#casos-de-uso",
+          "palavras": 87,
+          "limite": 90,
+          "passou": true
+        },
+        {
+          "el": "#assinar",
+          "palavras": 331,
+          "limite": 90,
+          "passou": false
+        },
+        {
+          "el": "#faq",
+          "palavras": 96,
+          "limite": 90,
+          "passou": false
+        },
+        {
+          "el": "section.final-cta \"Domingo que vem, a escala já pode estar \"",
+          "palavras": 32,
+          "limite": 90,
+          "passou": true
+        }
+      ],
+      "jargao": [],
+      "cabecalho": {
+        "altura": 65,
+        "fixo": true,
+        "temCta": false,
+        "menuEscondido": true
+      },
+      "rolagemLateral": false,
+      "larguraDoc": 1440,
+      "alturaDoc": 8013,
+      "contraste": {
+        "ok": 176,
+        "total": 176,
+        "abaixoDe3": 0,
+        "falhas": [],
+        "sobreImagem": [
+          "span \"MINISTRAL\"",
+          "a \"Como funciona\"",
+          "a \"Recursos\"",
+          "a \"Planos\"",
+          "a \"Casos de uso\"",
+          "a \"Dúvidas\"",
+          "a.login-link \"Acessar sistema\"",
+          "a.button.button-ouro \"Liberar 3 meses grátis\""
+        ]
+      },
+      "fonte": {
+        "corpoOk": 32,
+        "corpoTotal": 32,
+        "falhas": []
+      },
+      "alvos": {
+        "ok": 39,
+        "total": 39,
+        "falhas": []
+      },
+      "cta": {
+        "el": "a.button.button-ouro \"Liberar 3 meses grátis\"",
+        "origem": "data-cta=principal",
+        "topo": 516,
+        "base": 572,
+        "altura": 56,
+        "naDobra": true
+      },
+      "todosCta": [
+        516,
+        1957,
+        2573,
+        5589,
+        7342
+      ],
+      "ctaFixo": false,
+      "seo": {
+        "lang": "pt-BR",
+        "titulo": "Ministral — escalas de todos os ministérios da igreja",
+        "descricao": "Ministral: a escala de todos os ministérios da igreja num só lugar, com troca direta entre voluntários. Cadastre-se e ganhe 3 meses grátis no Enterprise.",
+        "h1": [
+          "A escala da igreja inteira, pronta sem planilha."
+        ],
+        "ogImage": "https://vendas.ministral.app/og-ministral.svg",
+        "viewport": "width=device-width, initial-scale=1.0",
+        "zoomBloqueado": false,
+        "canonical": "https://vendas.ministral.app/",
+        "jsonld": 1
+      },
+      "semAlt": [],
+      "grandesDemais": [
+        "img.real-product-image 1723px exibida a 619px"
+      ],
+      "linhasLongas": [],
+      "lcp": 1300,
+      "lcpEl": "h1",
+      "cls": 0.0008417548285590278,
+      "bytes": 0,
+      "js": 0,
+      "carga": 2011
+    },
+    "reduzido": {
+      "animacoesInfinitas": []
+    }
+  }
+}
