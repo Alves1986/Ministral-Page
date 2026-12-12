@@ -43,51 +43,52 @@ const navItems = [
 const featureCards = [
   {
     number: '01',
-    title: 'Escalas que fazem sentido',
-    text: 'Monte a semana com clareza, veja os conflitos antes que aconteçam e ajuste sem trocar dezenas de mensagens.',
+    title: 'Quem não pode, troca direto',
+    text: 'Quem não pode servir troca com outro da equipe, sem esperar aprovação do líder. A escala se atualiza na hora.',
     icon: 'calendar',
-    tone: 'lime'
+    tone: 'ouro',
+    quadro: true
   },
   {
     number: '02',
-    title: 'Pessoas no lugar certo',
-    text: 'Tenha uma visão simples de quem está disponível, quem já foi escalado e onde sua equipe precisa de atenção.',
+    title: 'Todos os ministérios, um só lugar',
+    text: 'Louvor, recepção, infantil e mídia: membros e ausências na mesma visão.',
     icon: 'users',
-    tone: 'blue'
+    tone: 'navy'
   },
   {
     number: '03',
-    title: 'Operação sem ruído',
-    text: 'Centralize a rotina em um só lugar e transforme o acompanhamento da equipe em um processo leve.',
-    icon: 'shield',
-    tone: 'sand'
+    title: 'Presença que vira reconhecimento',
+    text: 'Confirmação de presença, destaques com GloryCoins e IA da saúde do ministério.',
+    icon: 'spark',
+    tone: 'navy'
   }
 ];
 
 const useCases = [
   {
     badge: 'LP',
-    tone: 'avatar-lime',
+    tone: 'avatar-ouro',
     cardClass: '',
     role: 'Liderança Pastoral',
     context: 'Visão de múltiplos ministérios',
-    description: 'Substitui listas espalhadas em grupos de mensagem por um painel único de escalas, avisos e confirmações da equipe para os cultos da semana.'
+    description: 'Listas em grupos viram um painel único de escalas e confirmações da semana.'
   },
   {
     badge: 'CV',
-    tone: 'avatar-blue',
+    tone: 'avatar-navy',
     cardClass: 'testimonial-card-blue',
     role: 'Coordenação de Voluntários',
     context: 'Prevenção de conflitos de agenda',
-    description: 'Identifica indisponibilidades e choques de horário antes de publicar a escala mensal, distribuindo funções com transparência.'
+    description: 'Choques de horário aparecem antes de publicar a escala.'
   },
   {
     badge: 'LL',
-    tone: 'avatar-sand',
+    tone: 'avatar-creme',
     cardClass: 'testimonial-card-sand',
     role: 'Liderança de Louvor',
     context: 'Repertório e funções integrados',
-    description: 'Conecta músicas, links de referência, tonalidades e membros escalados no mesmo evento para que todos cheguem preparados ao ensaio.'
+    description: 'Músicas, tonalidades e escalados no mesmo evento.'
   }
 ];
 
@@ -155,73 +156,100 @@ app.innerHTML = `
   <header class="site-header">
     <div class="container header-inner">
       <a class="wordmark" href="#top" aria-label="Ministral, início">
-        <span class="brand-lockup"><img src="/ministral-logo-official.png" alt="Logo Ministral" /><span>ministral</span></span>
+        <span class="brand-lockup"><img src="/ministral-logo-official.png" alt="" width="512" height="512" /><span>ministral</span></span>
       </a>
       <nav class="desktop-nav" aria-label="Navegação principal">
         ${navItems.map(([label, href]) => `<a href="${href}">${label}</a>`).join('')}
       </nav>
       <div class="header-actions">
         <a class="login-link" href="https://ministral.app" target="_blank" rel="noreferrer">Acessar sistema ${icon('external', 15)}</a>
-        <a class="button button-lime button-small" href="https://wa.me/5542991534011" target="_blank" rel="noreferrer" aria-label="Falar no WhatsApp">${icon('spark', 15)} WhatsApp</a>
+        <a class="button button-ouro button-small" href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis</a>
       </div>
+      <a class="button button-ouro header-cta-mobile" href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">3 meses grátis</a>
       <button class="mobile-menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">${icon('menu', 23)}</button>
     </div>
     <div class="mobile-nav" aria-hidden="true">
       ${navItems.map(([label, href]) => `<a href="${href}">${label}</a>`).join('')}
       <a href="https://ministral.app" target="_blank" rel="noreferrer">Acessar sistema ${icon('external', 15)}</a>
-      <a class="button button-dark" href="#assinar">Quero começar ${icon('arrow', 16)}</a>
+      <a class="button button-ouro" href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 16)}</a>
     </div>
   </header>
 
   <main id="top" tabindex="-1">
-    <section class="hero section-pad">
-      <div class="hero-orbit hero-orbit-one"></div>
-      <div class="hero-orbit hero-orbit-two"></div>
+    <section class="hero">
       <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="eyebrow-mark"></span> Organização que libera tempo</div>
-          <h1>Menos conflito de escala. <em>Mais gente certa</em> no lugar certo.</h1>
-          <p class="hero-lead">O Ministral coloca equipes, escalas e pagamentos em um fluxo claro — para você cuidar do que realmente importa: servir melhor. Novas organizações já entram com <strong>3 meses grátis no Plano Enterprise</strong>.</p>
-<div class="hero-actions">
-             <a class="button button-lime" href="#assinar">Liberar 3 meses grátis ${icon('arrow', 18)}</a>
-             <a class="text-link" href="#como-funciona">Ver como funciona <span>${icon('arrow', 16)}</span></a>
-           </div>
-           <div class="hero-note"><span class="note-check">${icon('check', 13)}</span> 3 meses grátis no Plano Enterprise no cadastro · Sem cartão · Conformidade LGPD & CDC.</div>
-         </div>
-        <div class="hero-visual hero-visual-real reveal reveal-delay" id="produto">
-          <div class="visual-label label-top"><span class="status-dot"></span> visão geral da operação</div>
-          <div class="real-dashboard-frame"><img src="/ministral-dashboard-fictional.png" alt="Visão geral do painel Ministral com avatares ilustrativos" /><span class="real-dashboard-note">captura real do sistema · perfis ilustrativos</span></div>
-          <div class="visual-label label-bottom">${icon('spark', 15)} uma operação mais leve começa aqui</div>
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-mark"></span> Gestão de ministérios de igreja</div>
+          <h1>A escala da igreja inteira, <em>pronta sem planilha.</em></h1>
+          <p class="hero-lead">Todos os ministérios num só lugar. Quem não pode, troca direto — sem aprovação do líder.</p>
+          <div class="hero-actions">
+            <a class="button button-ouro" data-cta="principal" href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 18)}</a>
+            <a class="text-link" href="#como-funciona">Ver como funciona <span>${icon('arrow', 16)}</span></a>
+          </div>
+          <div class="hero-note"><span class="note-check">${icon('check', 13)}</span> Sem cartão · sem cobrança automática</div>
         </div>
-       </div>
-      <div class="container trust-strip"><span>Para quem coordena pessoas e precisa de clareza</span><div class="trust-line"></div><span class="trust-item">${icon('check', 14)} 3 meses grátis no Enterprise</span><span class="trust-item">${icon('check', 14)} escalas previsíveis</span><span class="trust-item">${icon('check', 14)} cobrança transparente via Asaas</span></div>
-    </section>
-
-    <section class="statement section-pad" id="como-funciona">
-      <div class="container statement-grid">
-        <div class="section-index">01 <span></span> o problema</div>
-        <div class="statement-copy"><h2>Planilha resolve uma vez. <em>O Ministral resolve toda semana.</em></h2><p>Quando a escala muda, a informação se espalha. Quando alguém falta, o improviso custa tempo. O Ministral organiza a operação antes que o problema apareça.</p></div>
-        <div class="statement-aside"><div class="rotating-badge"><span>feito para</span><strong>servir<br/>melhor</strong><small>✦</small></div><p>Uma visão simples para decisões que precisam acontecer rápido.</p></div>
+        <div class="hero-visual">
+          <div class="quadro" role="img" aria-label="Quadro de escalas do Ministral: louvor, recepção, infantil e mídia confirmados para o culto de domingo">
+            <svg viewBox="0 0 520 430" aria-hidden="true">
+              <rect width="520" height="430" rx="16" fill="#0A1830"/>
+              <rect width="520" height="430" rx="16" fill="url(#luzQuadro)"/>
+              <defs>
+                <radialGradient id="luzQuadro" cx="50%" cy="0%" r="80%">
+                  <stop offset="0%" stop-color="#D6B25E" stop-opacity=".22"/><stop offset="60%" stop-color="#D6B25E" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="ouroQuadro" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#EBD193"/><stop offset="100%" stop-color="#B8933F"/>
+                </linearGradient>
+              </defs>
+              <text x="36" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#D6B25E">DOMINGO · CULTO DA NOITE</text>
+              <text x="36" y="92" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" fill="#F5F7FC">Escala da semana</text>
+              ${[['Louvor','8 confirmados',1],['Recepção','4 confirmados',1],['Infantil','6 confirmados',1],['Mídia','3 confirmados',1]].map(([nome,detalhe],i)=>`
+              <g>
+                <rect x="36" y="${122+i*66}" width="448" height="52" rx="14" fill="rgba(245,247,252,.06)" stroke="rgba(214,178,94,.3)"/>
+                <circle cx="66" cy="${148+i*66}" r="13" fill="url(#ouroQuadro)"/>
+                <path d="m60 ${148+i*66} 4 4 8-8" stroke="#0A1830" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="94" y="${143+i*66}" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#F5F7FC">${nome}</text>
+                <text x="94" y="${164+i*66}" font-family="Inter, Arial, sans-serif" font-size="14" fill="#A9BAD6">${detalhe}</text>
+                <circle cx="448" cy="${148+i*66}" r="5" fill="#D6B25E"/>
+              </g>`).join('')}
+            </svg>
+          </div>
+          <span class="quadro-selo selo-troca">${icon('check', 16)} Troca sem aprovação do líder</span>
+          <span class="quadro-selo selo-glory">${icon('spark', 16)} GloryCoins de presença</span>
+        </div>
       </div>
     </section>
 
-    <section class="features-section section-pad" id="recursos">
+    <section class="statement section-pad" id="como-funciona">
+      <div class="container statement-inner reveal">
+        <div class="fio-ouro"></div>
+        <h2>Planilha resolve uma vez. <em>O Ministral resolve toda semana.</em></h2>
+        <p>Quando alguém falta, a informação se espalha e o improviso custa o culto. Aqui, a escala se organiza antes de o problema aparecer.</p>
+      </div>
+    </section>
+
+    <section class="features-section section-clara section-pad" id="recursos">
       <div class="container">
-        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-mark"></span> O que muda na prática</div><h2>Clareza para organizar.<br/><em>Tranquilidade para conduzir.</em></h2></div><p>Você não precisa de mais uma ferramenta complicada. Precisa de um lugar em que a operação faça sentido.</p></div>
-        <div class="feature-grid">${featureCards.map((card) => `<article class="feature-card"><div class="feature-top"><span class="feature-number">${card.number}</span><span class="feature-icon ${card.tone}">${icon(card.icon, 22)}</span></div><h3>${card.title}</h3><p>${card.text}</p><a class="feature-link" href="#assinar">Conhecer este recurso ${icon('arrow', 15)}</a></article>`).join('')}</div>
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-mark"></span> O que muda na prática</div><h2>Clareza para organizar.<br/><em>Tranquilidade para conduzir.</em></h2></div><p>A escala da igreja inteira, num lugar só.</p></div>
+        <div class="feature-grid">${featureCards.map((card) => `<article class="feature-card reveal"><div class="feature-top"><span class="feature-number">${card.number}</span><span class="feature-icon">${icon(card.icon, 24)}</span></div><h3>${card.title}</h3><p>${card.text}</p>${card.quadro ? `<div class="mini-quadro" aria-hidden="true"><svg viewBox="0 0 380 120"><rect x="6" y="8" width="368" height="46" rx="13" fill="rgba(245,247,252,.07)" stroke="rgba(214,178,94,.35)"/><circle cx="34" cy="31" r="11" fill="#D6B25E"/><path d="m29 31 4 4 7-7" stroke="#0A1830" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="58" y="38" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#F5F7FC">Sai: Ana · Entra: Pedro</text><rect x="6" y="66" width="368" height="46" rx="13" fill="rgba(245,247,252,.04)" stroke="rgba(214,178,94,.2)"/><circle cx="34" cy="89" r="11" fill="none" stroke="#D6B25E" stroke-width="2.4"/></svg></div>` : ''}</article>`).join('')}</div>
+        <div class="recursos-cta"><a class="button button-dark" data-cta href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 17)}</a></div>
       </div>
     </section>
 
     <section class="steps-section section-pad">
-      <div class="container steps-grid"><div class="steps-intro"><div class="eyebrow"><span class="eyebrow-mark"></span> Como funciona</div><h2>Do caos da semana a um fluxo que <em>você enxerga.</em></h2><p>Comece com o que você já faz hoje. O Ministral dá forma, ritmo e visibilidade para a sua rotina.</p><a class="button button-outline" href="#assinar">Liberar 3 meses grátis ${icon('arrow', 17)}</a></div><div class="steps-list"><div class="step-item"><span class="step-number">1</span><div><h3>Cadastre sua organização</h3><p>Entre com 3 meses grátis no Plano Enterprise já liberado, sem exigir cartão de crédito.</p></div><span class="step-icon">${icon('users', 20)}</span></div><div class="step-item"><span class="step-number">2</span><div><h3>Monte a escala com clareza</h3><p>Distribua a semana, identifique conflitos e publique com segurança.</p></div><span class="step-icon">${icon('calendar', 20)}</span></div><div class="step-item"><span class="step-number">3</span><div><h3>Acompanhe e mantenha o ritmo</h3><p>Tenha uma visão atualizada da operação e cuide do que pedir atenção.</p></div><span class="step-icon">${icon('trend', 20)}</span></div><div class="step-item step-item-payment"><span class="step-number">4</span><div><h3>Pagamento seguro via Asaas</h3><p>O Ministral usa o Asaas como provedor de pagamentos — não armazenamos nenhum dado de cartão. Assine sem taxas ocultas, cancele em 1 clique no app e tenha 7 dias de garantia legal (CDC Art. 49).</p></div><span class="step-icon">${icon('lock', 20)}</span></div></div></div>
+      <div class="container steps-grid">
+        <div class="steps-intro reveal"><div class="eyebrow"><span class="eyebrow-mark"></span> Como funciona</div><h2>Do caos da semana a um fluxo que <em>você enxerga.</em></h2><p>Comece com o que você já faz hoje.</p><a class="button button-outline" data-cta href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 17)}</a></div>
+        <div class="steps-list">
+          <div class="step-item reveal"><span class="step-number">1</span><div><h3>Cadastre sua igreja</h3><p>3 meses grátis no Enterprise, sem cartão.</p></div></div>
+          <div class="step-item reveal"><span class="step-number">2</span><div><h3>Monte a escala com clareza</h3><p>Distribua a semana e veja os conflitos antes.</p></div></div>
+          <div class="step-item reveal"><span class="step-number">3</span><div><h3>Acompanhe e mantenha o ritmo</h3><p>Presença, ausências e trocas visíveis.</p></div></div>
+          <div class="step-item reveal"><span class="step-number">4</span><div><h3>Se continuar, pague com transparência</h3><p>Via Asaas, sem taxas ocultas. Cancele em 1 clique; 7 dias de garantia (CDC Art. 49).</p></div></div>
+        </div>
+      </div>
     </section>
 
-    <section class="proof-section section-pad">
-      <div class="container proof-grid"><div class="proof-quote"><span class="quote-mark">“</span><blockquote>A ferramenta certa não faz mais barulho. Ela devolve o silêncio que a operação estava pedindo.</blockquote><div class="quote-caption"><span class="quote-line"></span><span>Uma nova forma de organizar começa com uma visão mais clara.</span></div></div><div class="proof-card"><div class="proof-card-top"><span class="eyebrow">confiança na rotina</span>${icon('heart', 19)}</div><div class="proof-metric">1<span> só lugar</span></div><p>para acompanhar pessoas, escalas, pendências e o próximo passo da sua operação.</p><div class="proof-list"><span>${icon('check', 14)} sem planilha espalhada</span><span>${icon('check', 14)} sem depender de memória</span><span>${icon('check', 14)} sem cobrança escondida</span></div></div></div>
-    </section>
-
-    <section class="real-product-section section-pad">
-      <div class="container real-product-grid"><div class="real-product-image-wrap"><img src="/ministral-schedule-fictional.png" alt="Central de Escalas do Ministral com perfis ilustrativos" class="real-product-image" /><div class="real-image-caption"><span class="status-dot"></span><span>captura real do sistema · perfis ilustrativos</span></div></div><div class="real-product-copy"><div class="eyebrow"><span class="eyebrow-mark"></span> Produto de verdade, rotina de verdade</div><h2>Da agenda do culto ao detalhe da <em>escala.</em></h2><p>A Central de Escalas reúne cultos, vagas, funções e regras de agenda em uma visão operacional única. Organize a equipe, libere a escala e acompanhe cada compromisso sem ruído.</p><div class="real-product-points"><span>${icon('calendar', 16)} cultos e programações do mês</span><span>${icon('users', 16)} membros organizados por função</span><span>${icon('spark', 16)} escala liberada com poucos cliques</span></div><a class="text-link" href="https://ministral.app" target="_blank" rel="noreferrer">Ver o painel real <span>${icon('external', 15)}</span></a></div></div>
+    <section class="real-product-section section-clara section-pad">
+      <div class="container real-product-grid"><div class="real-product-image-wrap"><img src="/ministral-schedule-fictional.png" alt="Central de Escalas do Ministral com cultos, vagas e funções da semana" class="real-product-image" width="1723" height="913" loading="lazy" decoding="async" /><div class="real-image-caption"><span class="status-dot"></span><span>Captura real · perfis ilustrativos</span></div></div><div class="real-product-copy"><div class="eyebrow"><span class="eyebrow-mark"></span> Produto de verdade, rotina de verdade</div><h2>Da agenda do culto ao detalhe da <em>escala.</em></h2><p>A Central de Escalas reúne cultos, vagas, funções e regras de agenda em uma visão operacional única. Organize a equipe, libere a escala e acompanhe cada compromisso sem ruído.</p><div class="real-product-points"><span>${icon('calendar', 17)} Cultos e programações do mês</span><span>${icon('users', 17)} Membros organizados por função</span><span>${icon('spark', 17)} Escala liberada com poucos cliques</span></div><a class="text-link" href="https://ministral.app" target="_blank" rel="noreferrer">Ver o painel real <span>${icon('external', 15)}</span></a></div></div>
     </section>
 
     <section class="testimonials-section section-pad" id="casos-de-uso">
@@ -229,7 +257,7 @@ app.innerHTML = `
         <div class="testimonials-heading">
           <div>
             <div class="eyebrow"><span class="eyebrow-mark"></span> Aplicações reais por função</div>
-            <h2>Mais presença no culto.<br/><em>Menos ruído na operação.</em></h2>
+            <h2>Mais presença no culto.<br/><em>Menos ruído na semana.</em></h2>
           </div>
           <p class="testimonials-disclaimer">Cenários operacionais demonstrativos das funcionalidades disponíveis no sistema Ministral (sem uso de depoimentos fictícios, em conformidade com o Art. 37 do CDC).</p>
         </div>
@@ -248,12 +276,12 @@ app.innerHTML = `
       </div>
     </section>
 
-    <section class="offer-section pricing-section section-pad" id="assinar">
+    <section class="pricing-section section-pad" id="assinar">
       <div class="container pricing-intro"><div><div class="eyebrow"><span class="eyebrow-mark"></span> Escolha o seu ritmo</div><h2>Comece no topo.<br/><em>3 meses por nossa conta.</em></h2></div><p><strong>Novas organizações:</strong> cadastre-se no plano <strong>Enterprise Free</strong> acima e ganhe 3 meses grátis sem cartão. <strong>Já tem organização?</strong> Escolha Pro (R$ 49/mês) ou Enterprise (R$ 99/mês) — cobrança imediata via Asaas, sem trial. Cancele em 1 clique, reembolso em 7 dias (CDC Art. 49).</p></div>
-      <div class="container pricing-grid">${pricingCards.map((plan) => `<article class="pricing-card ${plan.featured ? 'pricing-card-featured' : ''} ${plan.tone}"><div class="pricing-card-top"><span class="pricing-name">${plan.name}</span>${plan.badge ? `<span class="pricing-badge">${plan.badge}</span>` : (plan.featured ? '<span class="pricing-badge">mais escolhido</span>' : '')}</div><p class="pricing-description">${plan.description}</p><div class="pricing-price">${plan.price}${plan.suffix ? `<small>${plan.suffix}</small>` : ''}</div><p class="pricing-legal-note">${plan.legalNote}</p><div class="pricing-divider"></div><ul class="pricing-features">${plan.features.map((feature) => `<li>${icon('check', 14)} ${feature}</li>`).join('')}${plan.unavailable.map((feature) => `<li class="pricing-unavailable">${icon('close', 14)} ${feature}</li>`).join('')}</ul><a class="button ${plan.buttonClass || (plan.featured ? 'button-lime' : 'button-light')} button-full" href="${plan.checkout}" target="_blank" rel="noreferrer">${plan.ctaLabel || 'Assinar Agora'} ${icon('arrow', 16)}</a></article>`).join('')}</div>
+      <div class="container pricing-grid">${pricingCards.map((plan) => `<article class="pricing-card ${plan.featured ? 'pricing-card-featured' : ''} ${plan.tone}"><div class="pricing-card-top"><span class="pricing-name">${plan.name}</span>${plan.badge ? `<span class="pricing-badge">${plan.badge}</span>` : (plan.featured ? '<span class="pricing-badge">mais escolhido</span>' : '')}</div><p class="pricing-description">${plan.description}</p><div class="pricing-price">${plan.price}${plan.suffix ? `<small>${plan.suffix}</small>` : ''}</div><small class="pricing-legal-note">${plan.legalNote}</small><div class="pricing-divider"></div><ul class="pricing-features">${plan.features.map((feature) => `<li>${icon('check', 14)} ${feature}</li>`).join('')}${plan.unavailable.map((feature) => `<li class="pricing-unavailable">${icon('close', 14)} ${feature}</li>`).join('')}</ul><a class="button ${plan.featured ? 'button-ouro' : 'button-light'} button-full" ${plan.featured ? 'data-cta' : ''} href="${plan.checkout}" target="_blank" rel="noreferrer">${plan.ctaLabel || 'Assinar Agora'} ${icon('arrow', 16)}</a></article>`).join('')}</div>
       <div class="container pricing-footnote">
-        <span>${icon('shield', 15)} Pagamento seguro via Asaas · Preço total final sem taxas ocultas (CDC Art. 31)</span>
-        <span>Direito de arrependimento em 7 dias corridos com reembolso integral (CDC Art. 49) · Cancelamento direto no app.</span>
+        <small>${icon('shield', 15)} Pagamento seguro via Asaas · Preço total final sem taxas ocultas (CDC Art. 31)</small>
+        <small>Direito de arrependimento em 7 dias corridos com reembolso integral (CDC Art. 49) · Cancelamento direto no app.</small>
       </div>
     </section>
 
@@ -268,7 +296,7 @@ app.innerHTML = `
         </div>
         <div class="faq-list">
           ${faqs.map(([question, answer], index) => `
-            <details class="faq-item" ${index === 0 ? 'open' : ''}>
+            <details class="faq-item">
               <summary><span>${question}</span><span class="faq-plus">${icon('plus', 17)}</span></summary>
               <p>${answer}</p>
             </details>
@@ -276,12 +304,23 @@ app.innerHTML = `
         </div>
       </div>
     </section>
+    <section class="final-cta">
+      <div class="final-cta-inner reveal">
+        <div class="final-peca" aria-hidden="true"><svg viewBox="0 0 560 190"><path d="M70 190 V95 a210 95 0 0 1 420 0 V190" fill="none" stroke="rgba(214,178,94,.45)" stroke-width="2"/><path d="M105 190 V105 a175 80 0 0 1 350 0 V190" fill="none" stroke="rgba(214,178,94,.25)" stroke-width="2"/><circle cx="180" cy="128" r="17" fill="#D6B25E"/><path d="m172 128 6 6 11-11" stroke="#0A1830" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="280" cy="96" r="21" fill="#D6B25E"/><path d="m270 96 7 7 13-13" stroke="#0A1830" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="380" cy="128" r="17" fill="#D6B25E"/><path d="m372 128 6 6 11-11" stroke="#0A1830" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="40" y1="190" x2="520" y2="190" stroke="rgba(214,178,94,.5)" stroke-width="2"/></svg></div>
+        <h2>Domingo que vem, a escala <em>já pode estar pronta.</em></h2>
+        <p>Cadastre sua igreja e use o Plano Enterprise completo por 3 meses, sem cartão.</p>
+        <a class="button button-ouro" data-cta href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 18)}</a>
+        <div class="hero-note"><span class="note-check">${icon('check', 13)}</span> Sem cartão · sem cobrança automática</div>
+      </div>
+    </section>
   </main>
+
+  <div class="sticky-cta" id="sticky-cta"><a class="button button-ouro" href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 18)}</a></div>
 
   <footer class="site-footer">
     <div class="container footer-top">
       <div>
-        <a class="wordmark" href="#top"><span class="brand-lockup"><img src="/ministral-logo-official.png" alt="Logo Ministral" /><span>ministral</span></span></a>
+        <a class="wordmark" href="#top"><span class="brand-lockup"><img src="/ministral-logo-official.png" alt="" width="512" height="512" /><span>ministral</span></span></a>
         <p class="footer-tagline">A operação da sua equipe,<br/><em>finalmente sob controle.</em></p>
       </div>
       <div class="footer-links">
@@ -296,8 +335,8 @@ app.innerHTML = `
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>© 2026 Ministral. Todos os direitos reservados · Documentos Legais ${LEGAL_VERSION} em PT-BR.</span>
-      <span>Pagamentos processados via Asaas · Proteção LGPD (Lei 13.709/2018) e CDC (Lei 8.078/1990).</span>
+      <small>© 2026 Ministral. Todos os direitos reservados · Documentos Legais ${LEGAL_VERSION} em PT-BR.</small>
+      <small>Pagamentos via Asaas · LGPD (Lei 13.709/2018) e CDC (Lei 8.078/1990).</small>
       <a href="https://wa.me/5542991534011" target="_blank" rel="noreferrer" class="footer-whatsapp-cta">${icon('spark', 14)} WhatsApp: 55 42 99153-4011</a>
       <a href="#top" class="back-top">voltar ao topo ${icon('arrowUp', 14)}</a>
     </div>
@@ -460,13 +499,19 @@ const saveCookieChoice = (choice) => {
   if (cookieBanner) cookieBanner.hidden = true;
 };
 
+// O banner não cobre a primeira tela (onde mora o CTA): aparece após a
+// primeira rolagem ou 20s. A página não usa cookies não essenciais.
+const mostrarCookieBanner = () => { if (cookieBanner) cookieBanner.hidden = false; };
 try {
   const existingConsent = localStorage.getItem(COOKIE_STORAGE_KEY);
   if (!existingConsent && cookieBanner) {
-    cookieBanner.hidden = false;
+    const timer = setTimeout(mostrarCookieBanner, 20000);
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 900) { clearTimeout(timer); mostrarCookieBanner(); }
+    }, { passive: true, once: true });
   }
 } catch {
-  if (cookieBanner) cookieBanner.hidden = false;
+  mostrarCookieBanner();
 }
 
 document.querySelector('#cookie-reject-btn')?.addEventListener('click', () => saveCookieChoice('rejected_non_essential'));
@@ -480,4 +525,20 @@ const observer = new IntersectionObserver((entries) => {
     if (entry.isIntersecting) entry.target.classList.add('is-visible');
   });
 }, { threshold: 0.12 });
-document.querySelectorAll('.reveal, .feature-card, .step-item, .proof-card').forEach((element) => observer.observe(element));
+document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
+
+// Barra fixa do polegar: entra depois do hero e sai quando planos/chamada estão na tela.
+const stickyCta = document.querySelector('#sticky-cta');
+if (stickyCta && 'IntersectionObserver' in window) {
+  const zonas = new Set();
+  const vigia = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) zonas.add(entry.target); else zonas.delete(entry.target);
+    });
+    stickyCta.classList.toggle('is-on', zonas.size === 0 && window.scrollY > 520);
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.hero, #assinar, .final-cta').forEach((el) => vigia.observe(el));
+  window.addEventListener('scroll', () => {
+    stickyCta.classList.toggle('is-on', zonas.size === 0 && window.scrollY > 520);
+  }, { passive: true });
+}
