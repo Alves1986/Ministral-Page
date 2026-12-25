@@ -100,7 +100,7 @@ const faqs = [
   ['Como funciona a parte de pagamentos e renovação?', 'Os planos pagos (Pro por R$ 49,00/mês e Enterprise por R$ 99,00/mês) possuem preço final transparente, sem taxas ocultas ou fidelidade, com renovação mensal automática processada via Asaas. Você recebe aviso antes da renovação.'],
   ['Como funcionam o cancelamento e o reembolso de 7 dias (CDC Art. 49)?', 'Você pode cancelar sua assinatura a qualquer momento diretamente dentro do aplicativo (menu Meu Plano > Gerenciar / Cancelar Assinatura), sem multa e sem precisar falar com atendente, ou pelo suporte se preferir. Conforme o Art. 49 do Código de Defesa do Consumidor, você tem 7 dias corridos após a primeira cobrança para desistir da contratação e receber reembolso integral (100%).'],
   ['O pagamento via Asaas é seguro?', 'Sim. O pagamento acontece no ambiente seguro de checkout do Asaas (instituição de pagamento regulada pelo Banco Central), separado da área de gestão do Ministral. O Ministral não armazena números completos de cartão de crédito.'],
-  ['Como funcionam os 3 meses gratuitos no Plano Enterprise?', 'Ao cadastrar uma nova organização, o Plano Enterprise completo já entra liberado automaticamente por 3 meses gratuitos, sem exigir cartão de crédito e sem cobrança automática ao final. Durante os 3 meses, sua igreja tem acesso irrestrito: membros e ministérios ilimitados, múltiplos administradores, relatórios avançados, notificações Push e IA avançada ilimitada.'],
+  ['Como funcionam os 3 meses gratuitos no Plano Enterprise?', 'Ao cadastrar uma nova organização, o Plano Enterprise completo já entra liberado automaticamente por 3 meses gratuitos, sem cobrança automática ao final. Durante os 3 meses, sua igreja tem acesso irrestrito: membros e ministérios ilimitados, múltiplos administradores, relatórios avançados, notificações Push e IA avançada ilimitada.'],
   ['O que acontece após os 3 meses gratuitos?', 'Não há cobrança automática. Ao final dos 3 meses gratuitos no Plano Enterprise, você escolhe livremente dentro do aplicativo se deseja manter o Plano Enterprise (R$ 99,00/mês) ou migrar para o Plano Pro (R$ 49,00/mês), de acordo com a realidade da sua equipe.'],
   ['Como meus dados pessoais e o uso de IA são protegidos (LGPD)?', 'Seguimos a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Coletamos apenas os dados necessários para a operação, não vendemos dados a terceiros e não utilizamos seus dados para treinar modelos públicos de Inteligência Artificial. No painel do app (Meu Perfil > Privacidade LGPD), você pode baixar todos os seus dados em JSON/CSV ou excluir sua conta definitivamente a qualquer momento.']
 ];
@@ -111,7 +111,7 @@ const pricingCards = [
     badge: 'liberado no cadastro',
     price: 'Grátis',
     suffix: 'por 3 meses',
-    description: 'Plano Enterprise completo para novas organizações · sem cartão de crédito',
+    description: 'Plano Enterprise completo para novas organizações',
     checkout: 'https://ministral.app/?register=true',
     ctaLabel: 'Liberar 3 meses grátis',
     buttonClass: 'button-dark',
@@ -188,7 +188,7 @@ app.innerHTML = `
             <a class="button button-ouro" data-cta="principal" href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 18)}</a>
             <a class="text-link" href="#como-funciona">Ver como funciona <span>${icon('arrow', 16)}</span></a>
           </div>
-          <div class="hero-note"><span class="note-check">${icon('check', 13)}</span> Sem cartão · sem cobrança automática</div>
+          <div class="hero-note"><span class="note-check">${icon('check', 13)}</span> Sem cobrança automática</div>
         </div>
         <div class="hero-visual">
           <div class="quadro" role="img" aria-label="Quadro de escalas do Ministral: louvor, recepção, infantil e mídia confirmados para o culto de domingo">
@@ -244,7 +244,7 @@ app.innerHTML = `
       <div class="container steps-grid">
         <div class="steps-intro reveal"><div class="eyebrow"><span class="eyebrow-mark"></span> Como funciona</div><h2>Do caos da semana a um fluxo que <em>você enxerga.</em></h2><p>Comece com o que você já faz hoje.</p><a class="button button-outline" data-cta href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 17)}</a></div>
         <div class="steps-list">
-          <div class="step-item reveal"><span class="step-number">1</span><div><h3>Cadastre sua igreja</h3><p>3 meses grátis no Enterprise, sem cartão.</p></div></div>
+          <div class="step-item reveal"><span class="step-number">1</span><div><h3>Cadastre sua igreja</h3><p>3 meses grátis no Enterprise.</p></div></div>
           <div class="step-item reveal"><span class="step-number">2</span><div><h3>Monte a escala com clareza</h3><p>Distribua a semana e veja os conflitos antes.</p></div></div>
           <div class="step-item reveal"><span class="step-number">3</span><div><h3>Acompanhe e mantenha o ritmo</h3><p>Presença, ausências e trocas visíveis.</p></div></div>
           <div class="step-item reveal"><span class="step-number">4</span><div><h3>Se continuar, pague com transparência</h3><p>Via Asaas, sem taxas ocultas. Cancele em 1 clique; 7 dias de garantia (CDC Art. 49).</p></div></div>
@@ -281,7 +281,7 @@ app.innerHTML = `
     </section>
 
     <section class="pricing-section section-pad" id="assinar">
-      <div class="container pricing-intro"><div><div class="eyebrow"><span class="eyebrow-mark"></span> Escolha o seu ritmo</div><h2>Comece no topo.<br/><em>3 meses por nossa conta.</em></h2></div><p><strong>Novas organizações:</strong> cadastre-se no plano <strong>Enterprise Free</strong> abaixo e ganhe 3 meses grátis sem cartão. <strong>Já tem organização?</strong> Escolha Pro (R$ 49/mês) ou Enterprise (R$ 99/mês) — cobrança imediata via Asaas, sem trial. Cancele em 1 clique, reembolso em 7 dias (CDC Art. 49).</p></div>
+      <div class="container pricing-intro"><div><div class="eyebrow"><span class="eyebrow-mark"></span> Escolha o seu ritmo</div><h2>Comece no topo.<br/><em>3 meses por nossa conta.</em></h2></div><p><strong>Novas organizações:</strong> cadastre-se no plano <strong>Enterprise Free</strong> abaixo e ganhe 3 meses grátis. <strong>Já tem organização?</strong> Escolha Pro (R$ 49/mês) ou Enterprise (R$ 99/mês) — cobrança imediata via Asaas, sem trial. Cancele em 1 clique, reembolso em 7 dias (CDC Art. 49).</p></div>
       <div class="container pricing-grid">${pricingCards.map((plan) => `<article class="pricing-card ${plan.featured ? 'pricing-card-featured' : ''} ${plan.tone}"><div class="pricing-card-top"><span class="pricing-name">${plan.name}</span>${plan.badge ? `<span class="pricing-badge">${plan.badge}</span>` : (plan.featured ? '<span class="pricing-badge">mais escolhido</span>' : '')}</div><p class="pricing-description">${plan.description}</p><div class="pricing-price">${plan.price}${plan.suffix ? `<small>${plan.suffix}</small>` : ''}</div><small class="pricing-legal-note">${plan.legalNote}</small><div class="pricing-divider"></div><ul class="pricing-features">${plan.features.map((feature) => `<li>${icon('check', 14)} ${feature}</li>`).join('')}${plan.unavailable.map((feature) => `<li class="pricing-unavailable">${icon('close', 14)} ${feature}</li>`).join('')}</ul><a class="button ${plan.featured ? 'button-ouro' : 'button-light'} button-full" ${plan.featured ? 'data-cta' : ''} href="${plan.checkout}" target="_blank" rel="noreferrer">${plan.ctaLabel || 'Assinar Agora'} ${icon('arrow', 16)}</a></article>`).join('')}</div>
       <div class="container pricing-footnote">
         <small>${icon('shield', 15)} Pagamento seguro via Asaas · Preço total final sem taxas ocultas (CDC Art. 31)</small>
@@ -312,9 +312,9 @@ app.innerHTML = `
       <div class="final-cta-inner reveal">
         <div class="final-peca" aria-hidden="true"><svg viewBox="0 0 560 190"><path d="M70 190 V95 a210 95 0 0 1 420 0 V190" fill="none" stroke="rgba(214,178,94,.45)" stroke-width="2"/><path d="M105 190 V105 a175 80 0 0 1 350 0 V190" fill="none" stroke="rgba(214,178,94,.25)" stroke-width="2"/><circle cx="180" cy="128" r="17" fill="#D6B25E"/><path d="m172 128 6 6 11-11" stroke="#0A1830" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="280" cy="96" r="21" fill="#D6B25E"/><path d="m270 96 7 7 13-13" stroke="#0A1830" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="380" cy="128" r="17" fill="#D6B25E"/><path d="m372 128 6 6 11-11" stroke="#0A1830" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="40" y1="190" x2="520" y2="190" stroke="rgba(214,178,94,.5)" stroke-width="2"/></svg></div>
         <h2>Domingo que vem, a escala <em>já pode estar pronta.</em></h2>
-        <p>Cadastre sua igreja e use o Plano Enterprise completo por 3 meses, sem cartão.</p>
+        <p>Cadastre sua igreja e use o Plano Enterprise completo por 3 meses.</p>
         <a class="button button-ouro" data-cta href="https://ministral.app/?register=true" target="_blank" rel="noreferrer">Liberar 3 meses grátis ${icon('arrow', 18)}</a>
-        <div class="hero-note"><span class="note-check">${icon('check', 13)}</span> Sem cartão · sem cobrança automática</div>
+        <div class="hero-note"><span class="note-check">${icon('check', 13)}</span> Sem cobrança automática</div>
       </div>
     </section>
   </main>
@@ -365,7 +365,7 @@ app.innerHTML = `
           <h3>1. Objeto e Identificação (${COMPANY_NAME})</h3>
           <p>O Ministral (${COMPANY_NAME}, CNPJ ${COMPANY_CNPJ}, ${COMPANY_ADDRESS}) disponibiliza plataforma SaaS para organização de escalas, equipes, repertórios e comunicação ministerial.</p>
           <h3>2. Planos, Preço Total e Renovação Automática (CDC Art. 31)</h3>
-          <p>Novas organizações cadastradas recebem 3 (três) meses gratuitos de degustação no Plano Enterprise, sem exigência de cartão de crédito e sem cobrança automática ao término. Os planos pagos (Pro por R$ 49,00/mês e Enterprise por R$ 99,00/mês) possuem preço final sem taxas ocultas ou fidelidade, com renovação mensal automática via Asaas mediante aviso prévio.</p>
+          <p>Novas organizações cadastradas recebem 3 (três) meses gratuitos de degustação no Plano Enterprise, sem cobrança automática ao término. Os planos pagos (Pro por R$ 49,00/mês e Enterprise por R$ 99,00/mês) possuem preço final sem taxas ocultas ou fidelidade, com renovação mensal automática via Asaas mediante aviso prévio.</p>
           <h3>3. Direito de Arrependimento em 7 Dias (CDC Art. 49) e Cancelamento Fácil</h3>
           <p>O assinante pode desistir da contratação no prazo de até 7 (sete) dias corridos a contar da confirmação do primeiro pagamento, com reembolso integral (100%). O cancelamento da assinatura recorrente pode ser feito a qualquer momento pelo próprio painel do aplicativo (menu <em>Meu Plano &gt; Gerenciar / Cancelar Assinatura</em>) ou pelo e-mail <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>, sem multa.</p>
           <h3>4. Requisitos de Idade e Consentimento Parental (LGPD Art. 14)</h3>
